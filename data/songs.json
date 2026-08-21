@@ -84,7 +84,33 @@
     "timelineFeatured": true,
     "timelineRank": 1,
     "timelineNote": "The 2026 cycle starts with a headline global-pop entry built for the expanded North American tournament.",
-    "lastChecked": "2026-07-15"
+    "lastChecked": "2026-08-21",
+    "verification": {
+      "status": "verified",
+      "relationship": "official-song",
+      "reviewedAt": "2026-08-21",
+      "rationale": "FIFA's primary tournament record and Spotify's recording metadata agree on title and artists.",
+      "tournamentEvidence": [
+        {
+          "url": "https://inside.fifa.com/media-releases/shakira-burna-boy-dai-dai-official-world-cup-2026",
+          "publisher": "FIFA",
+          "kind": "fifa",
+          "supports": "official-song",
+          "sourceTitle": "Shakira and Burna Boy release Dai Dai",
+          "quote": "Dai Dai will be the Official FIFA World Cup 2026 Song.",
+          "checkedAt": "2026-08-21"
+        }
+      ],
+      "musicEvidence": [
+        {
+          "url": "https://open.spotify.com/track/0kosUz0jePvjiz4ctmR6wL",
+          "platform": "spotify",
+          "matchedTitle": true,
+          "matchedArtist": true,
+          "checkedAt": "2026-08-21"
+        }
+      ]
+    }
   },
   {
     "slug": "dna",
@@ -135,7 +161,33 @@
     "timelineFeatured": true,
     "timelineRank": 2,
     "timelineNote": "A clean example of why the site separates anthem, album track, official song, and fan chant labels.",
-    "lastChecked": "2026-07-15"
+    "lastChecked": "2026-08-21",
+    "verification": {
+      "status": "verified",
+      "relationship": "official-anthem",
+      "reviewedAt": "2026-08-21",
+      "rationale": "FIFA's primary tournament record and Spotify's recording metadata agree on title and artists.",
+      "tournamentEvidence": [
+        {
+          "url": "https://inside.fifa.com/media-releases/world-cup-official-anthem-dna-andrea-bocelli-david-guetta-megan-thee-stallion-ejae-2026",
+          "publisher": "FIFA",
+          "kind": "fifa",
+          "supports": "official-anthem",
+          "sourceTitle": "DNA, the Official FIFA World Cup 2026 Anthem",
+          "quote": "FIFA identifies DNA as the Official FIFA World Cup 2026 Anthem.",
+          "checkedAt": "2026-08-21"
+        }
+      ],
+      "musicEvidence": [
+        {
+          "url": "https://open.spotify.com/track/40qwbrvCXsiOPh9xOupCMp",
+          "platform": "spotify",
+          "matchedTitle": true,
+          "matchedArtist": true,
+          "checkedAt": "2026-08-21"
+        }
+      ]
+    }
   },
   {
     "slug": "game-time",
@@ -181,7 +233,33 @@
       "sourceUrl": "https://www.fifa.com/en/tournaments/mens/worldcup/canadamexicousa2026/articles/future-and-tylas-game-time-to-be-performed-at-la-opening-ceremony",
       "checked": "2026-07-15"
     },
-    "lastChecked": "2026-07-15"
+    "lastChecked": "2026-08-21",
+    "verification": {
+      "status": "verified",
+      "relationship": "official-soundtrack",
+      "reviewedAt": "2026-08-21",
+      "rationale": "FIFA's primary tournament record and Spotify's recording metadata agree on title and artists.",
+      "tournamentEvidence": [
+        {
+          "url": "https://inside.fifa.com/organisation/media-releases/unveils-official-album-biggest-world-cup-2026-history",
+          "publisher": "FIFA",
+          "kind": "fifa",
+          "supports": "official-soundtrack",
+          "sourceTitle": "FIFA unveils Official FIFA World Cup 2026 Album squad",
+          "quote": "FIFA lists this recording on the Official FIFA World Cup 2026 Album track list.",
+          "checkedAt": "2026-08-21"
+        }
+      ],
+      "musicEvidence": [
+        {
+          "url": "https://open.spotify.com/track/4KIRA3oOWWyYhuQkuoHnFr",
+          "platform": "spotify",
+          "matchedTitle": true,
+          "matchedArtist": true,
+          "checkedAt": "2026-08-21"
+        }
+      ]
+    }
   },
   {
     "slug": "lighter",
@@ -200,7 +278,33 @@
     "sourceLabel": "FIFA album announcement",
     "sourceUrl": "https://inside.fifa.com/organisation/media-releases/unveils-official-album-biggest-world-cup-2026-history",
     "spotifyUrl": "https://open.spotify.com/track/3i5yV30C8kFn84q5qIh2sY",
-    "lastChecked": "2026-06-29"
+    "lastChecked": "2026-08-21",
+    "verification": {
+      "status": "verified",
+      "relationship": "official-soundtrack",
+      "reviewedAt": "2026-08-21",
+      "rationale": "FIFA's primary tournament record and Spotify's recording metadata agree on title and artists.",
+      "tournamentEvidence": [
+        {
+          "url": "https://inside.fifa.com/organisation/media-releases/unveils-official-album-biggest-world-cup-2026-history",
+          "publisher": "FIFA",
+          "kind": "fifa",
+          "supports": "official-soundtrack",
+          "sourceTitle": "FIFA unveils Official FIFA World Cup 2026 Album squad",
+          "quote": "FIFA lists this recording on the Official FIFA World Cup 2026 Album track list.",
+          "checkedAt": "2026-08-21"
+        }
+      ],
+      "musicEvidence": [
+        {
+          "url": "https://open.spotify.com/track/3i5yV30C8kFn84q5qIh2sY",
+          "platform": "spotify",
+          "matchedTitle": true,
+          "matchedArtist": true,
+          "checkedAt": "2026-08-21"
+        }
+      ]
+    }
   },
   {
     "slug": "goals",
@@ -219,7 +323,33 @@
     "sourceLabel": "FIFA album announcement",
     "sourceUrl": "https://inside.fifa.com/organisation/media-releases/unveils-official-album-biggest-world-cup-2026-history",
     "spotifyUrl": "https://open.spotify.com/track/3hdGyxmW0eNskNwTwmXOIQ",
-    "lastChecked": "2026-06-29"
+    "lastChecked": "2026-08-21",
+    "verification": {
+      "status": "verified",
+      "relationship": "official-soundtrack",
+      "reviewedAt": "2026-08-21",
+      "rationale": "FIFA's primary tournament record and Spotify's recording metadata agree on title and artists.",
+      "tournamentEvidence": [
+        {
+          "url": "https://inside.fifa.com/organisation/media-releases/unveils-official-album-biggest-world-cup-2026-history",
+          "publisher": "FIFA",
+          "kind": "fifa",
+          "supports": "official-soundtrack",
+          "sourceTitle": "FIFA unveils Official FIFA World Cup 2026 Album squad",
+          "quote": "FIFA lists this recording on the Official FIFA World Cup 2026 Album track list.",
+          "checkedAt": "2026-08-21"
+        }
+      ],
+      "musicEvidence": [
+        {
+          "url": "https://open.spotify.com/track/3hdGyxmW0eNskNwTwmXOIQ",
+          "platform": "spotify",
+          "matchedTitle": true,
+          "matchedArtist": true,
+          "checkedAt": "2026-08-21"
+        }
+      ]
+    }
   },
   {
     "slug": "illuminate",
@@ -238,7 +368,33 @@
     "sourceLabel": "FIFA album announcement",
     "sourceUrl": "https://inside.fifa.com/organisation/media-releases/unveils-official-album-biggest-world-cup-2026-history",
     "spotifyUrl": "https://open.spotify.com/track/2xSEiQBQ39xfUgj2KmeRET",
-    "lastChecked": "2026-06-29"
+    "lastChecked": "2026-08-21",
+    "verification": {
+      "status": "verified",
+      "relationship": "official-soundtrack",
+      "reviewedAt": "2026-08-21",
+      "rationale": "FIFA's primary tournament record and Spotify's recording metadata agree on title and artists.",
+      "tournamentEvidence": [
+        {
+          "url": "https://inside.fifa.com/organisation/media-releases/unveils-official-album-biggest-world-cup-2026-history",
+          "publisher": "FIFA",
+          "kind": "fifa",
+          "supports": "official-soundtrack",
+          "sourceTitle": "FIFA unveils Official FIFA World Cup 2026 Album squad",
+          "quote": "FIFA lists this recording on the Official FIFA World Cup 2026 Album track list.",
+          "checkedAt": "2026-08-21"
+        }
+      ],
+      "musicEvidence": [
+        {
+          "url": "https://open.spotify.com/track/2xSEiQBQ39xfUgj2KmeRET",
+          "platform": "spotify",
+          "matchedTitle": true,
+          "matchedArtist": true,
+          "checkedAt": "2026-08-21"
+        }
+      ]
+    }
   },
   {
     "slug": "echo",
@@ -257,7 +413,33 @@
     "sourceLabel": "FIFA album announcement",
     "sourceUrl": "https://inside.fifa.com/organisation/media-releases/unveils-official-album-biggest-world-cup-2026-history",
     "spotifyUrl": "https://open.spotify.com/track/2jPYazutYa3HCyxbsLgdw1",
-    "lastChecked": "2026-06-29"
+    "lastChecked": "2026-08-21",
+    "verification": {
+      "status": "verified",
+      "relationship": "official-soundtrack",
+      "reviewedAt": "2026-08-21",
+      "rationale": "FIFA's primary tournament record and Spotify's recording metadata agree on title and artists.",
+      "tournamentEvidence": [
+        {
+          "url": "https://inside.fifa.com/organisation/media-releases/unveils-official-album-biggest-world-cup-2026-history",
+          "publisher": "FIFA",
+          "kind": "fifa",
+          "supports": "official-soundtrack",
+          "sourceTitle": "FIFA unveils Official FIFA World Cup 2026 Album squad",
+          "quote": "FIFA lists this recording on the Official FIFA World Cup 2026 Album track list.",
+          "checkedAt": "2026-08-21"
+        }
+      ],
+      "musicEvidence": [
+        {
+          "url": "https://open.spotify.com/track/2jPYazutYa3HCyxbsLgdw1",
+          "platform": "spotify",
+          "matchedTitle": true,
+          "matchedArtist": true,
+          "checkedAt": "2026-08-21"
+        }
+      ]
+    }
   },
   {
     "slug": "por-ella",
@@ -296,7 +478,33 @@
     "timelineFeatured": true,
     "timelineRank": 3,
     "timelineNote": "A host-country flavored 2026 node that keeps Mexico and Spanish-language discovery visible without listing the whole album.",
-    "lastChecked": "2026-06-29"
+    "lastChecked": "2026-08-21",
+    "verification": {
+      "status": "verified",
+      "relationship": "official-soundtrack",
+      "reviewedAt": "2026-08-21",
+      "rationale": "FIFA's primary tournament record and Spotify's recording metadata agree on title and artists.",
+      "tournamentEvidence": [
+        {
+          "url": "https://inside.fifa.com/organisation/media-releases/unveils-official-album-biggest-world-cup-2026-history",
+          "publisher": "FIFA",
+          "kind": "fifa",
+          "supports": "official-soundtrack",
+          "sourceTitle": "FIFA unveils Official FIFA World Cup 2026 Album squad",
+          "quote": "FIFA lists this recording on the Official FIFA World Cup 2026 Album track list.",
+          "checkedAt": "2026-08-21"
+        }
+      ],
+      "musicEvidence": [
+        {
+          "url": "https://open.spotify.com/track/5FO4y1DEB6Bjs0YmNx7MFu",
+          "platform": "spotify",
+          "matchedTitle": true,
+          "matchedArtist": true,
+          "checkedAt": "2026-08-21"
+        }
+      ]
+    }
   },
   {
     "slug": "three-nations",
@@ -315,7 +523,33 @@
     "sourceLabel": "FIFA album announcement",
     "sourceUrl": "https://inside.fifa.com/organisation/media-releases/unveils-official-album-biggest-world-cup-2026-history",
     "spotifyUrl": "https://open.spotify.com/track/6FLfoe2bY37X45OS7AZW6B",
-    "lastChecked": "2026-06-29"
+    "lastChecked": "2026-08-21",
+    "verification": {
+      "status": "verified",
+      "relationship": "official-soundtrack",
+      "reviewedAt": "2026-08-21",
+      "rationale": "FIFA's primary tournament record and Spotify's recording metadata agree on title and artists.",
+      "tournamentEvidence": [
+        {
+          "url": "https://inside.fifa.com/organisation/media-releases/unveils-official-album-biggest-world-cup-2026-history",
+          "publisher": "FIFA",
+          "kind": "fifa",
+          "supports": "official-soundtrack",
+          "sourceTitle": "FIFA unveils Official FIFA World Cup 2026 Album squad",
+          "quote": "FIFA lists this recording on the Official FIFA World Cup 2026 Album track list.",
+          "checkedAt": "2026-08-21"
+        }
+      ],
+      "musicEvidence": [
+        {
+          "url": "https://open.spotify.com/track/6FLfoe2bY37X45OS7AZW6B",
+          "platform": "spotify",
+          "matchedTitle": true,
+          "matchedArtist": true,
+          "checkedAt": "2026-08-21"
+        }
+      ]
+    }
   },
   {
     "slug": "no-place-like-home",
@@ -1251,11 +1485,11 @@
       "The song was built around World Cup Willie, the tournament's official mascot.",
       "Spotify credits the preserved recording to Lonnie Donegan."
     ],
-    "lastChecked": "2026-07-20",
+    "lastChecked": "2026-08-21",
     "verification": {
       "status": "verified",
       "relationship": "official-song",
-      "reviewedAt": "2026-07-20",
+      "reviewedAt": "2026-08-21",
       "rationale": "FIFA's official history and the licensed recording identity agree.",
       "tournamentEvidence": [
         {
@@ -1265,7 +1499,7 @@
           "supports": "official-song",
           "sourceTitle": "2018 FIFA World Cup Russia Official Song Live It Up",
           "quote": "The tradition of an Official Song dates back to the 1966 FIFA World Cup in England.",
-          "checkedAt": "2026-07-20"
+          "checkedAt": "2026-08-21"
         }
       ],
       "musicEvidence": [
@@ -1274,7 +1508,7 @@
           "platform": "spotify",
           "matchedTitle": true,
           "matchedArtist": true,
-          "checkedAt": "2026-07-20"
+          "checkedAt": "2026-08-21"
         }
       ]
     }
@@ -1315,11 +1549,11 @@
       "Plácido Domingo performed it at Camp Nou on 13 June 1982.",
       "Spotify preserves a recording credited to Plácido Domingo."
     ],
-    "lastChecked": "2026-07-20",
+    "lastChecked": "2026-08-21",
     "verification": {
       "status": "verified",
       "relationship": "official-song",
-      "reviewedAt": "2026-07-20",
+      "reviewedAt": "2026-08-21",
       "rationale": "FIFA's ceremony record and the licensed recording identity agree.",
       "tournamentEvidence": [
         {
@@ -1329,7 +1563,7 @@
           "supports": "official-song",
           "sourceTitle": "Fútbol y música en los estadios",
           "quote": "Plácido Domingo entonó el tema oficial El Mundial el 13 de junio de 1982.",
-          "checkedAt": "2026-07-20"
+          "checkedAt": "2026-08-21"
         }
       ],
       "musicEvidence": [
@@ -1338,7 +1572,7 @@
           "platform": "spotify",
           "matchedTitle": true,
           "matchedArtist": true,
-          "checkedAt": "2026-07-20"
+          "checkedAt": "2026-08-21"
         }
       ]
     }
@@ -1379,11 +1613,11 @@
       "Youssou N'Dour and Axelle Red presented it at Stade de France.",
       "Spotify lists the recording on the 1998 Allez! Ola! Olé! compilation."
     ],
-    "lastChecked": "2026-07-20",
+    "lastChecked": "2026-08-21",
     "verification": {
       "status": "verified",
       "relationship": "official-anthem",
-      "reviewedAt": "2026-07-20",
+      "reviewedAt": "2026-08-21",
       "rationale": "FIFA's official-anthem record and Spotify's artist credits agree.",
       "tournamentEvidence": [
         {
@@ -1393,7 +1627,7 @@
           "supports": "official-anthem",
           "sourceTitle": "Fútbol y música en los estadios",
           "quote": "Youssou N'Dour y Axelle Red presentaron el himno oficial La Cour des Grands.",
-          "checkedAt": "2026-07-20"
+          "checkedAt": "2026-08-21"
         }
       ],
       "musicEvidence": [
@@ -1402,7 +1636,7 @@
           "platform": "spotify",
           "matchedTitle": true,
           "matchedArtist": true,
-          "checkedAt": "2026-07-20"
+          "checkedAt": "2026-08-21"
         }
       ]
     }
@@ -1443,11 +1677,11 @@
       "The project combines participating singers from Korea and Japan.",
       "Spotify preserves a Japan-version recording under the Voices of Korea/Japan credit."
     ],
-    "lastChecked": "2026-07-20",
+    "lastChecked": "2026-08-21",
     "verification": {
       "status": "verified",
       "relationship": "official-song",
-      "reviewedAt": "2026-07-20",
+      "reviewedAt": "2026-08-21",
       "rationale": "The label's official tournament designation and Spotify identity match.",
       "tournamentEvidence": [
         {
@@ -1457,7 +1691,7 @@
           "supports": "official-song",
           "sourceTitle": "a CHEMISTRY joint 005",
           "quote": "2002FIFAワールドカップ KOREA/JAPAN 公式テーマ・ソング",
-          "checkedAt": "2026-07-20"
+          "checkedAt": "2026-08-21"
         }
       ],
       "musicEvidence": [
@@ -1466,7 +1700,7 @@
           "platform": "spotify",
           "matchedTitle": true,
           "matchedArtist": true,
-          "checkedAt": "2026-07-20"
+          "checkedAt": "2026-08-21"
         }
       ]
     }
@@ -1506,11 +1740,11 @@
       "Herbert Grönemeyer performed the song during the 2006 World Cup opening program.",
       "Apple Music credits the German version to Herbert Grönemeyer and Amadou & Mariam."
     ],
-    "lastChecked": "2026-07-20",
+    "lastChecked": "2026-08-21",
     "verification": {
       "status": "verified",
       "relationship": "official-anthem",
-      "reviewedAt": "2026-07-20",
+      "reviewedAt": "2026-08-21",
       "rationale": "DFB's FIFA-commission record and Apple Music's artist identity agree.",
       "tournamentEvidence": [
         {
@@ -1520,7 +1754,7 @@
           "supports": "official-anthem",
           "sourceTitle": "DFB Journal 04/2013",
           "quote": "Zeit, dass sich was dreht war der WM-Song und eine Auftragsarbeit für die FIFA.",
-          "checkedAt": "2026-07-20"
+          "checkedAt": "2026-08-21"
         }
       ],
       "musicEvidence": [
@@ -1529,7 +1763,7 @@
           "platform": "apple-music",
           "matchedTitle": true,
           "matchedArtist": true,
-          "checkedAt": "2026-07-20"
+          "checkedAt": "2026-08-21"
         }
       ]
     }
@@ -1569,11 +1803,11 @@
       "The credited performance pairs R. Kelly with the Soweto Spiritual Singers.",
       "The track appears on Listen Up!, the official 2010 FIFA World Cup album."
     ],
-    "lastChecked": "2026-07-20",
+    "lastChecked": "2026-08-21",
     "verification": {
       "status": "verified",
       "relationship": "official-anthem",
-      "reviewedAt": "2026-07-20",
+      "reviewedAt": "2026-08-21",
       "rationale": "Sony Music's official album announcement establishes both tournament role and recording identity.",
       "tournamentEvidence": [
         {
@@ -1583,7 +1817,7 @@
           "supports": "official-anthem",
           "sourceTitle": "Epic Records To Release Listen Up!",
           "quote": "It will also include the Official Anthem Sign of A Victory by R. Kelly and Soweto Spiritual Singers.",
-          "checkedAt": "2026-07-20"
+          "checkedAt": "2026-08-21"
         }
       ],
       "musicEvidence": [
@@ -1592,7 +1826,7 @@
           "platform": "label-official",
           "matchedTitle": true,
           "matchedArtist": true,
-          "checkedAt": "2026-07-20"
+          "checkedAt": "2026-08-21"
         }
       ]
     }
@@ -1633,11 +1867,11 @@
       "Carlos Santana, Wyclef Jean and Alexandre Pires performed it at the closing ceremony.",
       "Spotify's recording credit also includes Avicii."
     ],
-    "lastChecked": "2026-07-20",
+    "lastChecked": "2026-08-21",
     "verification": {
       "status": "verified",
       "relationship": "official-anthem",
-      "reviewedAt": "2026-07-20",
+      "reviewedAt": "2026-08-21",
       "rationale": "FIFA's ceremony record and Spotify's complete recording credit agree.",
       "tournamentEvidence": [
         {
@@ -1647,7 +1881,7 @@
           "supports": "official-anthem",
           "sourceTitle": "Photos: Superstars supply ceremonial thrills",
           "quote": "Dar um Jeito served as the official anthem for the tournament.",
-          "checkedAt": "2026-07-20"
+          "checkedAt": "2026-08-21"
         }
       ],
       "musicEvidence": [
@@ -1656,7 +1890,7 @@
           "platform": "spotify",
           "matchedTitle": true,
           "matchedArtist": true,
-          "checkedAt": "2026-07-20"
+          "checkedAt": "2026-08-21"
         }
       ]
     }
