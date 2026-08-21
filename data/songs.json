@@ -1660,5 +1660,68 @@
         }
       ]
     }
+  },
+  {
+    "slug": "to-be-number-one",
+    "title": "To Be Number One",
+    "artist": "Giorgio Moroder Project",
+    "year": "1990",
+    "tournament": "1990 FIFA World Cup",
+    "country": "Italy",
+    "countrySlug": "italy",
+    "language": "English",
+    "type": "official",
+    "status": "Official song",
+    "summary": "Giorgio Moroder Project's English-language official song for Italy 1990 pairs the tournament's global pop ambition with Moroder's electronic production identity.",
+    "whyItMatters": "The track adds a distinct English route into the Italy 1990 catalog and helps visitors separate Moroder's recording from the Italian-language Un'estate italiana performance already indexed.",
+    "searchAngles": ["To Be Number One World Cup song", "Giorgio Moroder Italy 1990", "English Italia 90 song"],
+    "sourceLabel": "Giorgio Moroder official discography",
+    "sourceUrl": "https://www.giorgiomoroder.com/music/giorgio-moroder-project-to-be-number-one/",
+    "references": [
+      {
+        "kind": "Artist official",
+        "label": "Giorgio Moroder official discography",
+        "url": "https://www.giorgiomoroder.com/music/giorgio-moroder-project-to-be-number-one/",
+        "note": "Names the artist and album, lists the track, and identifies it as the official song of the 1990 FIFA World Cup."
+      },
+      {
+        "kind": "Licensed platform",
+        "label": "Apple Music extended version",
+        "url": "https://music.apple.com/us/song/1525408545",
+        "note": "Lists To Be Number One (Summer 1990) in an extended version credited to Giorgio Moroder Project."
+      }
+    ],
+    "facts": [
+      "Giorgio Moroder's official discography identifies To Be Number One as the official song of the 1990 FIFA World Cup in Italy.",
+      "The official page credits the album to Giorgio Moroder Project and gives a January 1990 release date.",
+      "Its tracklist labels the song To Be Number One (Summer 1990), while Apple Music preserves an extended version under the same project credit."
+    ],
+    "lastChecked": "2026-08-21",
+    "verification": {
+      "status": "verified",
+      "relationship": "official-song",
+      "reviewedAt": "2026-08-21",
+      "rationale": "The artist's official discography establishes both the World Cup relationship and the matching song identity.",
+      "tournamentEvidence": [
+        {
+          "url": "https://www.giorgiomoroder.com/music/giorgio-moroder-project-to-be-number-one/",
+          "publisher": "Giorgio Moroder",
+          "kind": "artist-official",
+          "supports": "official-song",
+          "sourceTitle": "GIORGIO MORODER PROJECT",
+          "quote": "To Be Number One is identified as the official song of FIFA World Cup Italy 1990.",
+          "checkedAt": "2026-08-21"
+        }
+      ],
+      "musicEvidence": [
+        {
+          "url": "https://www.giorgiomoroder.com/music/giorgio-moroder-project-to-be-number-one/",
+          "platform": "artist-official",
+          "matchedTitle": true,
+          "matchedArtist": true,
+          "checkedAt": "2026-08-21"
+        }
+      ]
+    }
   }
 ]
